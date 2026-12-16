@@ -1,0 +1,15 @@
+/.kaggle-cli/
+/kernel-metadata.json
+.kaggle/
+kaggle.json
+.env
+.env.*
+/data/*
+!/data/README.md
+*.zip
+*.pth
+*.pt
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
+/outputs/

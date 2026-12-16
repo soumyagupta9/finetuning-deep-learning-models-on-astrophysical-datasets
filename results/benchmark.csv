@@ -1,0 +1,6 @@
+experiment,kaggle_version,epochs,adapted_convolutions,trainable_parameters,initial_validation_rmse,epoch_1_rmse,epoch_2_rmse,epoch_3_rmse,training_validation_seconds
+full,4,3,,23583845,0.431702,0.103818,0.094857,0.091132,771.3
+lora_all,4,3,53,2617989,0.431702,0.104852,0.097825,0.093835,1254.0
+lora_last_3,8,3,42,2484261,0.431702,0.106706,0.099398,0.095959,904.9
+lora_last_2,7,3,29,2140197,0.431702,0.109205,0.101807,0.099489,710.0
+lora_last_1,6,3,10,1124389,0.431702,0.119466,0.112167,0.110288,656.6
